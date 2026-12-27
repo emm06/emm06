@@ -11,4 +11,4 @@ Interested in AI/ML, embedded systems, and low-level software development.
 
 📌 Some repositories remain private for academic integrity reasons.
 
-📫 elijahmoses1@gmail.com
+📫 Feel free to reach out at [elijahmoses1@gmail.com](mailto:elijahmoses1@gmail.com). I’m happy to share private projects on request, including my parallel matrix multiplication project using Pthreads.
